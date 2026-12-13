@@ -1,6 +1,7 @@
 import { daysUntil, formatDate, money, renewalLabel } from '../utils.js';
 
-export default function SubscriptionList({ items, onEdit, onDelete, onRenew, onToggle }) {
+export default function SubscriptionList({ items, hasLoaded, onEdit, onDelete, onRenew, onToggle }) {
+  if (!hasLoaded) return <p className="empty" role="status">Could not load subscriptions.</p>;
   if (!items.length) return <p className="empty">No subscriptions match. Add one with the form, or clear the filters.</p>;
   return (
     <ul className="list">
