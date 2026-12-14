@@ -3,6 +3,10 @@
     {
       "source": "/api/(.*)",
       "destination": "https://renewly-subscription-tracker-api.onrender.com/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
